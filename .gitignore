@@ -1,0 +1,24 @@
+# .NET und Visual Studio
+[Bb]in/
+[Oo]bj/
+artifacts/
+TestResults/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.log
+
+# Lokale Konfiguration. Die Vorlage im Repository bleibt versioniert.
+.mcp.json
+.claude/
+.vscode/*
+!.vscode/mcp.json.example
+.env
+.env.*
+*.pfx
+*.p12
+*.key
+.DS_Store
+Thumbs.db
