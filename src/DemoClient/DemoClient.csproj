@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType></PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="ModelContextProtocol" Version="2.2.0" />
+    <ProjectReference Include="../RepoTools/RepoTools.csproj" ReferenceOutputAssembly="false" />
+    <ProjectReference Include="../DemoApp/DemoApp.csproj" ReferenceOutputAssembly="false" />
+  </ItemGroup>
+</Project>

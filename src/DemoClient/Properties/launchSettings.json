@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "Demo interaktiv": {
+      "commandName": "Project"
+    },
+    "Smoke-Test": {
+      "commandName": "Project",
+      "commandLineArgs": "--smoke"
+    }
+  }
+}

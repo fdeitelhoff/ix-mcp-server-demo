@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "repo-tools": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": ["${workspaceFolder}/src/RepoTools/bin/Debug/net10.0/RepoTools.dll"],
+      "env": {
+        "MCP_PROJECT": "${workspaceFolder}/src/DemoApp/DemoApp.csproj",
+        "MCP_ALLOW_BUILD": "true"
+      }
+    }
+  }
+}
