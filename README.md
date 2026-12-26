@@ -4,7 +4,7 @@ Dieses Beispiel zum iX-Artikel „MCP: Eigene KI-Tools für Coding-Agenten bauen
 
 ## In drei Schritten zum ersten Build
 
-Du brauchst ein stabiles .NET-10-SDK ab 10.0.100 und beim ersten Restore Zugriff auf NuGet.org. Öffne ein Terminal im Verzeichnis der Datei `McpCSharpDemo.sln` und führe die Befehle nacheinander aus.
+Du brauchst ein stabiles .NET-11-SDK ab 11.0.100 und beim ersten Restore Zugriff auf NuGet.org. Öffne ein Terminal im Verzeichnis der Datei `McpCSharpDemo.sln` und führe die Befehle nacheinander aus.
 
 ```sh
 dotnet restore McpCSharpDemo.sln --locked-mode -m:1 --disable-build-servers
@@ -16,7 +16,7 @@ Wähle im Menü zuerst `2`. Der Server liest die Deklarationen der [DemoApp](src
 
 ### Alternative mit Visual Studio
 
-Öffne [McpCSharpDemo.sln](McpCSharpDemo.sln) in Visual Studio 2026 mit installiertem .NET-10-SDK. Erstelle die Projektmappe, lege **DemoClient** als Startprojekt fest und wähle das Profil **Demo interaktiv**. Starte die Demo mit **F5**. Der Client startet RepoTools, setzt den Projektpfad und gibt die DemoApp für Builds frei.
+Öffne [McpCSharpDemo.sln](McpCSharpDemo.sln) in Visual Studio 2026 ab Version 18.12 mit installiertem .NET-11-SDK (11.0.1xx). Erstelle die Projektmappe, lege **DemoClient** als Startprojekt fest und wähle das Profil **Demo interaktiv**. Starte die Demo mit **F5**. Der Client startet RepoTools, setzt den Projektpfad und gibt die DemoApp für Builds frei.
 
 ## Welche Datei gehört zu welchem Listing?
 

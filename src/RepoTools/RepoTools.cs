@@ -5,7 +5,7 @@ using ModelContextProtocol;
 using ModelContextProtocol.Server;
 
 public sealed record Declaration(
-    string Name, string Value, string? Condition, string? GroupCondition);
+    string Name, string Value, string? Condition = null, string? GroupCondition = null);
 public sealed record ProjectDeclarations(
     string Project, Declaration[] Properties);
 
