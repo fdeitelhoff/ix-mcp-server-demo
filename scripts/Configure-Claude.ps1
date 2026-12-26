@@ -2,7 +2,7 @@
 param()
 $ErrorActionPreference = 'Stop'
 $demoRoot = Split-Path $PSScriptRoot -Parent
-$server = Join-Path $demoRoot 'src/RepoTools/bin/Debug/net10.0/RepoTools.dll'
+$server = Join-Path $demoRoot 'src/RepoTools/bin/Debug/net11.0/RepoTools.dll'
 $target = Join-Path $demoRoot 'src/DemoApp/DemoApp.csproj'
 if (-not (Test-Path $server)) { throw 'Zuerst scripts/Prepare.ps1 oder den Solution-Build ausfuehren.' }
 Push-Location $demoRoot
